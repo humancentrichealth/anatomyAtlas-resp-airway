@@ -1,0 +1,9 @@
+{
+  "job": "RESP-AIRWAY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Detached adult upper conducting-airway teaching model from paired nasal airspaces and choanae through nasopharynx, laryngeal vestibule, glottis and cervical trachea. Regional lumen addresses communicate physiologically through the true glottic opening.",
+  "openScope": "Paranasal sinuses, middle ear, oral route and oesophageal inlet, full laryngopharyngeal and cartilage histology, distal trachea and bronchial arborisation, donor registration, clinical review and visitor runtime validation remain open. The positive basic whole 56\u00b3 interpolation can step through posterior pharyngeal tissue. Full physical wall geometry is closed at that bend. Whole-field airway containment remains unverified. Interactive lumen picks use the separately verified 48\u00b3 local sections.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave70\\resp-conducting-airway-r2"
+}

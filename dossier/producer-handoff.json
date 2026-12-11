@@ -1,0 +1,626 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "wave": 70,
+  "job": "RESP-AIRWAY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2:r2",
+  "producer": "w70-p1-resp-conducting-airway",
+  "candidateRun": "canonical",
+  "packageRoot": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2",
+  "scope": "Detached adult upper conducting-airway teaching model from paired nasal airspaces and choanae through nasopharynx, laryngeal vestibule, glottis and cervical trachea. Regional lumen addresses communicate physiologically through the true glottic opening.",
+  "openScope": "Paranasal sinuses, middle ear, oral route and oesophageal inlet, full laryngopharyngeal and cartilage histology, distal trachea and bronchial arborisation, donor registration, clinical review and visitor runtime validation remain open. The positive basic whole 56\u00b3 interpolation can step through posterior pharyngeal tissue. Full physical wall geometry is closed at that bend. Whole-field airway containment remains unverified. Interactive lumen picks use the separately verified 48\u00b3 local sections.",
+  "candidateMember": "outputs/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.10d",
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.hmc",
+    "sha256": "830b3192fad7c36cc6517aae5790f343da70bbe8ff56fc4f8bffb60d8156b155",
+    "bytes": 11709862
+  },
+  "nativeLeaf": {
+    "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.10d",
+    "sha256": "c112bd1ea5d51f4d7b62682827bb853a8ac7072a8e50705fb697becc2e9c5fba",
+    "bytes": 576512
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/strict/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.hmc",
+    "sha256": "830b3192fad7c36cc6517aae5790f343da70bbe8ff56fc4f8bffb60d8156b155",
+    "bytes": 11709862
+  },
+  "selection": {
+    "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/selection.json",
+    "sha256": "6655d0a2afefd9c83fcce9b444f982f128767ed73530f625f947b4dd398e8001",
+    "bytes": 5788
+  },
+  "reopenMatch": true,
+  "sections": {
+    "midsagittal-nasopharynx-larynx": {
+      "section": "midsagittal-vestibule-companion-oblique-57deg",
+      "referencePlane": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "plane": [
+        0.5446390350150271,
+        0.838670567945424,
+        0,
+        -0.015515405506990345
+      ],
+      "fullPrimaryContourAreaMm2": 374.72109283850625,
+      "registeredAreaRelativeDifference": 0.007137403369661476,
+      "centroidRegistrationDeltaMm": 0.11875655770786175,
+      "additionalWholePrimaryContourAreasMm2": [
+        2.808734064044667,
+        0.8462119260231186,
+        0.22884122483297786,
+        0.36052913677504445,
+        1.1729599288430204
+      ],
+      "companionAngleDegrees": 57.00000000000001,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/local-profile-fields/upper/export/upper-field-source.10d",
+        "sha256": "88bf1e0c91fefd6ba488ff8e326298be4b6b00abdd26720932758c9f4d02803a",
+        "bytes": 264000
+      },
+      "reference": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/attempt-h-thin/cut-candidates-basic-v2/export/sections/midsagittal-nasopharynx-larynx.json",
+        "sha256": "11423972e03b4ec047bc05b7a3ba302cb4074207fcfb6bf86894f3f0024ca29e",
+        "bytes": 940
+      },
+      "referenceSource": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/attempt-h-thin/native-fields-e/whole/export/whole-field-source.10d",
+        "sha256": "afe3be136c429e8dea1fe142ac3ed0989db175ff471cf7a34e01f23dcdd39716",
+        "bytes": 572224
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/attempt-h-thin/cut-candidates-basic-v2/export/sections/midsagittal-vestibule-companion-oblique-57deg.json",
+        "sha256": "fa2afe25eb24200cf6a97708ae738a4dda77eaefff393faedefdd189260a839e",
+        "bytes": 1298
+      },
+      "targetLumen": "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2:r2#supraglottic-laryngeal-vestibule-lumen",
+      "referenceWallTriangles": 6840,
+      "referenceLumenTriangles": 0,
+      "lumenTriangles": 4270,
+      "wallTriangles": 9432,
+      "cavityAreaMm2": 377.39562842921504,
+      "cavityCentroidM": [
+        -0.0030290743733271575,
+        0.020467103898398648,
+        -0.007397622735510531
+      ],
+      "reason": "Exact longitudinal plane retained for morphology. The open-ended airway needs a same-frame oblique section for a bounded lumen pick under rule 9d."
+    },
+    "coronal-glottic-ventricle": {
+      "section": "coronal-ventricle-companion-oblique-56deg-y6p8",
+      "referencePlane": [
+        0,
+        0,
+        1,
+        -0.002
+      ],
+      "plane": [
+        0,
+        0.8290375725550417,
+        0.5591929034707468,
+        -0.0064203255582333295
+      ],
+      "fullPrimaryContourAreaMm2": 417.68531710956916,
+      "registeredAreaRelativeDifference": 0.029017668877350314,
+      "centroidRegistrationDeltaMm": 0.14573496697148997,
+      "additionalWholePrimaryContourAreasMm2": [
+        0.5939553067328655
+      ],
+      "companionAngleDegrees": 56.0,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/local-profile-fields/upper/export/upper-field-source.10d",
+        "sha256": "88bf1e0c91fefd6ba488ff8e326298be4b6b00abdd26720932758c9f4d02803a",
+        "bytes": 264000
+      },
+      "reference": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/attempt-h-thin/cut-candidates-basic-v2/export/sections/coronal-glottic-ventricle.json",
+        "sha256": "a6b9b6737d75aefc97b86df84bd71a5bed749fba563052cc181e188e5eac8328",
+        "bytes": 943
+      },
+      "referenceSource": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/local-profile-fields/upper/export/upper-field-source.10d",
+        "sha256": "88bf1e0c91fefd6ba488ff8e326298be4b6b00abdd26720932758c9f4d02803a",
+        "bytes": 264000
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/attempt-h-thin/cut-candidates-basic-v2/export/sections/coronal-ventricle-companion-oblique-56deg-y6p8.json",
+        "sha256": "7e42e62562d47b2c4fc9415ffefea4275828cbde2d525f06c7891203de9ca106",
+        "bytes": 1299
+      },
+      "targetLumen": "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2:r2#supraglottic-laryngeal-vestibule-lumen",
+      "referenceWallTriangles": 8340,
+      "referenceLumenTriangles": 0,
+      "lumenTriangles": 5024,
+      "wallTriangles": 13518,
+      "cavityAreaMm2": 429.8055713363857,
+      "cavityCentroidM": [
+        -1.1163813969637104e-05,
+        0.008385762184012293,
+        -0.0009509891193601431
+      ],
+      "reason": "Exact longitudinal plane retained for morphology. The open-ended airway needs a same-frame oblique section for a bounded lumen pick under rule 9d."
+    },
+    "axial-cricoid-trachea": {
+      "section": "axial-cricoid-trachea",
+      "referencePlane": [
+        0,
+        1,
+        0,
+        0.0228
+      ],
+      "plane": [
+        0,
+        1,
+        0,
+        0.0228
+      ],
+      "fullPrimaryContourAreaMm2": 321.47950454205,
+      "registeredAreaRelativeDifference": 0.01613636946961729,
+      "centroidRegistrationDeltaMm": 0.00997353678367303,
+      "additionalWholePrimaryContourAreasMm2": [],
+      "companionAngleDegrees": 0.0,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/local-profile-fields/lower/export/lower-field-source.10d",
+        "sha256": "d72cbed83daebdd5d5230ca993bbaa5706a38d266013e88524c74d92be7b43e9",
+        "bytes": 332160
+      },
+      "reference": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/attempt-h-thin/cut-candidates-basic-v2/export/sections/axial-cricoid-trachea.json",
+        "sha256": "76ebb3d54cefd395eaad8fb6fd1a1772107c9f54a91a4d829e54f85dd59aecb0",
+        "bytes": 1252
+      },
+      "referenceSource": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/local-profile-fields/lower/export/lower-field-source.10d",
+        "sha256": "d72cbed83daebdd5d5230ca993bbaa5706a38d266013e88524c74d92be7b43e9",
+        "bytes": 332160
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/attempt-h-thin/cut-candidates-basic-v2/export/sections/axial-cricoid-trachea.json",
+        "sha256": "76ebb3d54cefd395eaad8fb6fd1a1772107c9f54a91a4d829e54f85dd59aecb0",
+        "bytes": 1252
+      },
+      "targetLumen": "urn:qualia:anatomy:medical-atlas:respiratory:adult-reference:adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2:r2#infraglottic-cervical-tracheal-lumen",
+      "referenceWallTriangles": 5630,
+      "referenceLumenTriangles": 3644,
+      "lumenTriangles": 3644,
+      "wallTriangles": 5630,
+      "cavityAreaMm2": 326.66701660425,
+      "cavityCentroidM": [
+        -5.058079373417126e-10,
+        -0.0228,
+        9.373504683834452e-06
+      ],
+      "reason": "Exact axial localized transverse cut through cricoid\u2013subglottic continuum."
+    }
+  },
+  "meshTriangleCount": 31000,
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/author.py",
+      "sha256": "1965f06d8589fcc292a0bcce7154d81318f2f24df1c8eb5b268eab2c04c8b1ac",
+      "bytes": 82061
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2-compile.log",
+      "sha256": "078af78dd6d65db4067e9ba30493c4d42923ba4bc47b8295e05c7c7da0aefba9",
+      "bytes": 1043
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2-readback.json",
+      "sha256": "9894d828d8f21058f07ad3e7ebb91805f8b46ac5b8145affe180e196b7a5e55b",
+      "bytes": 80789
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.hmc",
+      "sha256": "830b3192fad7c36cc6517aae5790f343da70bbe8ff56fc4f8bffb60d8156b155",
+      "bytes": 11709862
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.q42",
+      "sha256": "9cc870d7f5eaa8ad5415d112c9bcf263d2668dcf355267acf76860128e341e52",
+      "bytes": 9541
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/authorship.n3",
+      "sha256": "4f683b7cf983cd0f5981b4931aedfdd0392eb05e3e99e064abf5c36de4d0813a",
+      "bytes": 485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/conducting-airway-sections.svg",
+      "sha256": "6a8147b449e993f16add4f1665478b9d35effac854a40c72094f887424c15f02",
+      "bytes": 19711
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/element-compile.log",
+      "sha256": "8051f0a1e14c97291c1882f7d0ce9d553d6ae046d474ac9131c7e9b383fac0f5",
+      "bytes": 827
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/element-readback.json",
+      "sha256": "a91e12d65b1a0af22090b549dd39170785dc2a44582a6a846df4beaa25653a46",
+      "bytes": 80717
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/element.n3",
+      "sha256": "7d4c0d879d1b4bcd43c42a4f06ff2587b2afb0837bc5fb32d7ff84d761a4165b",
+      "bytes": 21583
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/element.q42",
+      "sha256": "1c3c8d9a301ed1d61a81ec26b235642cff9232f33dd5c56b7b8b40af1ce36756",
+      "bytes": 9541
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/element.shacl.ttl",
+      "sha256": "20daa654972f36a8b87f933fb92a7496f47d4bd2a5d640d0378d2bcbe64300e6",
+      "bytes": 1320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/element.shex",
+      "sha256": "71130f668ad7b78dbd263360427e3b9738746229460db9c520f337669fe9dae0",
+      "bytes": 281
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/exact-whole-neutral-planes.json",
+      "sha256": "6cdae3a7181203da23bb552f8cb44dd85ab6dc97423f6b66a15a009727e50b05",
+      "bytes": 1216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.10d",
+      "sha256": "c112bd1ea5d51f4d7b62682827bb853a8ac7072a8e50705fb697becc2e9c5fba",
+      "bytes": 576512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.q42",
+      "sha256": "9cc870d7f5eaa8ad5415d112c9bcf263d2668dcf355267acf76860128e341e52",
+      "bytes": 9541
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.sdfb",
+      "sha256": "b882dfd6352d935db921649993bb437405df0c55d7b0d5dca8d9d9b37afbea92",
+      "bytes": 289216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authoring/alias_audit.py",
+      "sha256": "25fe5df9951ac51b5b747c36ea85b110f1fed0aa2c842703b7cbd6a9297c4013",
+      "bytes": 7060
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authoring/author.py",
+      "sha256": "1965f06d8589fcc292a0bcce7154d81318f2f24df1c8eb5b268eab2c04c8b1ac",
+      "bytes": 82061
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authoring/field-lower.vibe",
+      "sha256": "40e0d9fa9b464fce5e342e4ffa06e53873e13a16b55dc6c2187909c43c161395",
+      "bytes": 262482
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authoring/field-upper.vibe",
+      "sha256": "a988035a7cf8dd44a03cb4978630a16a92c04b8f22b0c1f73f10f7883b3aeb1b",
+      "bytes": 132441
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authoring/field-whole.vibe",
+      "sha256": "eaaff256ae6577a47360acfaa41a5921b34a97895f075585ab1ca5e41a24bdd1",
+      "bytes": 5703
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authoring/physical-rig.vibe",
+      "sha256": "d80dbe26bff90262117216a3d8530cea3a79625cad8fa120dc43105542c98e2f",
+      "bytes": 12699
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authoring/signed-section-candidates.vibe",
+      "sha256": "5d71e76eca00dd7a353f31ffcb9fecb9baa39dabc6db49ce2ad395d8745176ec",
+      "bytes": 1921
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authoring/whole-analytic-grid.sdf",
+      "sha256": "32270760c32f40a363d21c6773249a9c8d96dbfaa890019b32177cdb9be9985b",
+      "bytes": 1048612
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/authorship.n3",
+      "sha256": "4f683b7cf983cd0f5981b4931aedfdd0392eb05e3e99e064abf5c36de4d0813a",
+      "bytes": 485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/conducting-airway-sections.svg",
+      "sha256": "6a8147b449e993f16add4f1665478b9d35effac854a40c72094f887424c15f02",
+      "bytes": 19711
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/diagnostics/posterior-refined-control.sdfb",
+      "sha256": "6dc426de4062e53be5c5879d26dae3ded6af8c759aa67bbe43b89fea1fb9b3c7",
+      "bytes": 316864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/element.n3",
+      "sha256": "7d4c0d879d1b4bcd43c42a4f06ff2587b2afb0837bc5fb32d7ff84d761a4165b",
+      "bytes": 21583
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/element.q42",
+      "sha256": "1c3c8d9a301ed1d61a81ec26b235642cff9232f33dd5c56b7b8b40af1ce36756",
+      "bytes": 9541
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/element.shacl.ttl",
+      "sha256": "20daa654972f36a8b87f933fb92a7496f47d4bd2a5d640d0378d2bcbe64300e6",
+      "bytes": 1320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/element.shex",
+      "sha256": "71130f668ad7b78dbd263360427e3b9738746229460db9c520f337669fe9dae0",
+      "bytes": 281
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "7ff1f394ad5e686679cf84ea22392abd9bac5e6a87ea72a8d119270176b9e0d3",
+      "bytes": 1313
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/motion/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2-vocal-fold-epiglottic-skin.10d",
+      "sha256": "7eac5fa00c0f4e8edb8b1073d4d99412ba1a6f91bdf7e8e67febcea6da389697",
+      "bytes": 662592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/native-section-matrix.json",
+      "sha256": "e4972069f386e109eea6d7ab3b73112300828d1e78e5a6bdcc70709fb0cf595e",
+      "bytes": 7783
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/partonomy-rules.n3",
+      "sha256": "a7d0de9158cb51f2d4cb10651f705c2735bbfbec6553ac3db7d03520f66b881e",
+      "bytes": 269
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/provenance/whole-conversion-receipt.json",
+      "sha256": "4593cdea21949ad50e9d6a54be07ba5046899408c59c9d9915fc8493246524f9",
+      "bytes": 1336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/provenance/whole-source.n3",
+      "sha256": "31cd29ac0db6631f415bf3d647a5ff9b48a8ddcf03724a98ac524cac1b99e5c4",
+      "bytes": 1435
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/registered/lower-field-source.10d",
+      "sha256": "d72cbed83daebdd5d5230ca993bbaa5706a38d266013e88524c74d92be7b43e9",
+      "bytes": 332160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/registered/lower.sdfb",
+      "sha256": "d7371691331b9b1d8fe882ae844b09a9ddcbda6c7e6ac6a54ba64c2aa46944a7",
+      "bytes": 235072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/registered/upper-field-source.10d",
+      "sha256": "88bf1e0c91fefd6ba488ff8e326298be4b6b00abdd26720932758c9f4d02803a",
+      "bytes": 264000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/registered/upper.sdfb",
+      "sha256": "ebbebe73b663b3ab0f8466820093210d852f3ac81dab0515768ef923a35969a8",
+      "bytes": 214336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/registered/whole-field-source.10d",
+      "sha256": "afe3be136c429e8dea1fe142ac3ed0989db175ff471cf7a34e01f23dcdd39716",
+      "bytes": 572224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/registered/whole.sdfb",
+      "sha256": "b882dfd6352d935db921649993bb437405df0c55d7b0d5dca8d9d9b37afbea92",
+      "bytes": 289216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/sections/axial-cricoid-trachea.json",
+      "sha256": "76ebb3d54cefd395eaad8fb6fd1a1772107c9f54a91a4d829e54f85dd59aecb0",
+      "bytes": 1252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/sections/coronal-glottic-ventricle.json",
+      "sha256": "a6b9b6737d75aefc97b86df84bd71a5bed749fba563052cc181e188e5eac8328",
+      "bytes": 943
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/sections/coronal-ventricle-companion-oblique-56deg-y6p8.json",
+      "sha256": "7e42e62562d47b2c4fc9415ffefea4275828cbde2d525f06c7891203de9ca106",
+      "bytes": 1299
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/sections/midsagittal-nasopharynx-larynx.json",
+      "sha256": "11423972e03b4ec047bc05b7a3ba302cb4074207fcfb6bf86894f3f0024ca29e",
+      "bytes": 940
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/sections/midsagittal-vestibule-companion-oblique-57deg.json",
+      "sha256": "fa2afe25eb24200cf6a97708ae738a4dda77eaefff393faedefdd189260a839e",
+      "bytes": 1298
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/semantic-parity.json",
+      "sha256": "19a5fc4fb3906f7a21d23d4cde2b3d48b5d7853d27c0ee688742133e60c8a5bf",
+      "bytes": 171826
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/species.md",
+      "sha256": "6d37b883ec27ab24207710d81b2fc041dc2e79e9fa9fffc4a9c4719cdf6bb48d",
+      "bytes": 871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/airway-metrology.json",
+      "sha256": "de4b1f08e68bc0578485d4301d0542f663f1cbd10a38ec9e210cce5c4aa6e295",
+      "bytes": 27878
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/airway-wall-support.json",
+      "sha256": "69a7e5b4c21873bb51d7a593d6f2c596761beaa93a57f64e9cc2af1e5d0ed650",
+      "bytes": 1235
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/basic-field-alias-localization.json",
+      "sha256": "bd55a21d0e671199447dcc52dc676792b1ea2aa5d454d2566df4a522a74bc394",
+      "bytes": 6087
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/confirmed-identities.json",
+      "sha256": "4043d53ff961d6df8e54e22e325e8db95adc6e5c7f94771a9a937579378522e5",
+      "bytes": 5603
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/direct-wall-probes.json",
+      "sha256": "de40586f1e8c4634d60c484fd3f03714ee0b977cad862e7bcf9cc6164cf59377",
+      "bytes": 4719
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/exact-whole-neutral-planes.json",
+      "sha256": "6cdae3a7181203da23bb552f8cb44dd85ab6dc97423f6b66a15a009727e50b05",
+      "bytes": 1216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/motion-execution.json",
+      "sha256": "18114efc58ac2b6f3e7c906457c4408347ed0d60e14ae39d27e8bd03708b6197",
+      "bytes": 1079
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/refined-field-alias-test.json",
+      "sha256": "970655a433f51d4290e2c0e3bc0d82620065dc9b521e74ad77d80109714ee5fb",
+      "bytes": 49402
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/shield-test-analytic.json",
+      "sha256": "8530c968ae6044807adcdd72538952242f0b894e4ff4ea090188d92fb6ee7eca",
+      "bytes": 3401
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/shield-test-native.json",
+      "sha256": "0cef3de93ad01f7a1861d3d9fd1364aab47094fc750a90c42ba84613c1f2e871",
+      "bytes": 25070
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/export/verification/topology-preserving-collapse.json",
+      "sha256": "2082ac1dc8ee80b6e6b4a2f41ab231de02a423e2811772e954e60f6cec2d9220",
+      "bytes": 638
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/glottic-communication-query.json",
+      "sha256": "cef9eb1b6c50996e3cd14d9af0f1f7fba88c8eeae7b2b543f5e7f90e630aa50f",
+      "bytes": 1728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/lumen-query.json",
+      "sha256": "396fb67a84032e2f79fe515339d180560d2338176977298844f3d7567bde2b35",
+      "bytes": 1027
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/manifest.q42.yaml",
+      "sha256": "7ff1f394ad5e686679cf84ea22392abd9bac5e6a87ea72a8d119270176b9e0d3",
+      "bytes": 1313
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/model-validation.json",
+      "sha256": "a0419b882f931a18b6b84b5718c702cc55f9a46635ddadf56a3877589dcaec52",
+      "bytes": 5299
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/native-section-matrix.json",
+      "sha256": "e4972069f386e109eea6d7ab3b73112300828d1e78e5a6bdcc70709fb0cf595e",
+      "bytes": 7783
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/native-verification.json",
+      "sha256": "68dc59de0da85423807d875a361c2ecafd2408833e51f5dc82cc75bd7b64b55c",
+      "bytes": 4570
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/partonomy-rules.n3",
+      "sha256": "a7d0de9158cb51f2d4cb10651f705c2735bbfbec6553ac3db7d03520f66b881e",
+      "bytes": 269
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "2e8ba81a0d3c7f53f1e22519a9a6a1de24a74915f1ddef00024e1f29a70337f0",
+      "bytes": 376664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/preview/index.html",
+      "sha256": "94fd11290bcdf54ad4aecc5f29f505720fa9fad77fa77a16af32975840555076",
+      "bytes": 1880112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/preview/review-receipt.json",
+      "sha256": "77f933e1ef923ffbc3f38a6bdb4d4d696cdb203ac7f7be408f9430c517465a0a",
+      "bytes": 3990
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "bd8e771dfaeff8aa2c4032934a3730882c5ebf7a2be7376dd516e8359b7c5232",
+      "bytes": 483549
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "8b8d2fa5786631eb66abd4763d1fa3c397895ff14a67baaaee8ace226fe1d9e0",
+      "bytes": 532611
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/preview.log",
+      "sha256": "823eb3cdac3df855c0d751915f36d79aa9f65add0c1242250e68a77fe264a0f1",
+      "bytes": 124
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/produce.log",
+      "sha256": "691faa4b1942359ab22fbd59d13f14b466fabaa58851ede1daa1d76dc579d11e",
+      "bytes": 397
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/reopen.log",
+      "sha256": "1362a13f2858c82e6473af2ef5b47b75346277663189e8093e5fac7ea624a9b1",
+      "bytes": 411
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/semantic-parity.json",
+      "sha256": "19a5fc4fb3906f7a21d23d4cde2b3d48b5d7853d27c0ee688742133e60c8a5bf",
+      "bytes": 171826
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/source.vibe",
+      "sha256": "3d384ceed78711e6452a794064a6e7ef23799f2dc03edc9f6cdc4831fd3620ed",
+      "bytes": 3801
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/species.md",
+      "sha256": "6d37b883ec27ab24207710d81b2fc041dc2e79e9fa9fffc4a9c4719cdf6bb48d",
+      "bytes": 871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/strict/adult-nasal-cavity-nasopharynx-larynx-glottis-and-cervical-tracheal-airway-skl2.hmc",
+      "sha256": "830b3192fad7c36cc6517aae5790f343da70bbe8ff56fc4f8bffb60d8156b155",
+      "bytes": 11709862
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/verify.log",
+      "sha256": "79829bd2f3c5f6ee15e29536a4a44f105371c64c18b1ad9396b8e031f11aae66",
+      "bytes": 3140
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/canonical/whole-conversion-receipt.json",
+      "sha256": "4593cdea21949ad50e9d6a54be07ba5046899408c59c9d9915fc8493246524f9",
+      "bytes": 1336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave70/resp-conducting-airway-r2/selection.json",
+      "sha256": "6655d0a2afefd9c83fcce9b444f982f128767ed73530f625f947b4dd398e8001",
+      "bytes": 5788
+    }
+  ],
+  "producerVisualReview": "Inspected front, side and three-quarter native images with nasal roof and tracheal rings, plus geometric section controls for the internal folds and true lumen."
+}
